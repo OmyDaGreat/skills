@@ -46,12 +46,12 @@
     "http4k-development": {
       "source": "https://github.com/http4k/agent-skills.git/plugins/http4k/skills/http4k-development",
       "type": "github-subdir",
-      "installed_at": "2026-11-14T16:04:49.207289949-05:00",
+      "installed_at": "2026-12-18T20:58:26.7993003-08:00",
       "repo_url": "https://github.com/http4k/agent-skills.git",
       "subdir": "plugins/http4k/skills/http4k-development",
-      "version": "d6ca978",
-      "tree_hash": "46353c2d51eb7716560d1acf239ae2b7a46da3df",
-      "commit": "d6ca97854bd9b99809deb593942a50650fc35642",
+      "version": "47a7040",
+      "tree_hash": "40babcb0ea806adf94d001db0dbf9bf904d27aa7",
+      "commit": "47a7040969d9ec4a57a751138b516e7fb2644176",
       "file_hashes": {
         "SKILL.md": "sha256:1db0e797c086723e30e061a74e661ccda808f28f29b039bbd796ea649efe30b5",
         "references/ai-a2a-client.md": "sha256:59eccd28f805e4348ad360209e7efffb45cfd2c747bd544d0df6698af2b1dd04",
@@ -97,7 +97,7 @@
         "references/client-jetty.md": "sha256:86b02ad63c6626759f382070d7bdebd6bed8bf838ea5c5da4e958a9ad3b47306",
         "references/client-okhttp.md": "sha256:a383896176f85a080a0dd7edb18dd6585abc970116b7c4f8c4e6a21a567b447c",
         "references/client-websocket.md": "sha256:468abbdd8d61b9743df9cf6976bf616140f06e653f8de5c513a95e97e1ce588c",
-        "references/compression.md": "sha256:277066c5e13ed1b989661fae814fc4add9ebe6526a06ef6bc9b8222c72107683",
+        "references/compression.md": "sha256:043be31514b5623b7aca552e509c46b04826ef550bfe1decabf8916989f3512c",
         "references/config.md": "sha256:b00e90eaf9870842cefed16bc414a28d0b55d363ec639db3dc320ca088df9c46",
         "references/connect-ai-anthropic-fake.md": "sha256:3f8ccf312e67da1f752eaebdfce078061db9c2057c9db06363f52eec86fc6661",
         "references/connect-ai-anthropic.md": "sha256:5c412853531e0edc68e27ee221e31bb633f4eca4aef1a3c5332626c7ce74671e",
@@ -145,8 +145,8 @@
         "references/connect-amazon-iotdataplane.md": "sha256:7118149a5203d2eb38a343c74c72f4fbaf5a74af3708b94499933218ae1a10b2",
         "references/connect-amazon-iotjobsdataplane-fake.md": "sha256:46a9992763d33ced5e430b89ef845a3244fb1770dbb56e294e1b0516eea1d3d7",
         "references/connect-amazon-iotjobsdataplane.md": "sha256:48cdae397b697fecb3d5d38395ba181348daf7ebe97ba5447fff721fc14dfc79",
-        "references/connect-amazon-kms-fake.md": "sha256:e22c658bb0a996e36e9f200f69c8ab3c74b3fa9fe406c0a0e1c5fe0a39a2a76f",
-        "references/connect-amazon-kms.md": "sha256:49b7eb70b8c6fcfd5517303629a61d30db49b03bfb42404adcdc8b089005e03b",
+        "references/connect-amazon-kms-fake.md": "sha256:19de9c519d4164c40dbd862bf2284d21d2db5fd729f1462ec14e27df50f04591",
+        "references/connect-amazon-kms.md": "sha256:af594f7513b5ab36824d11dec33fd268c34ab6ca964cc246565ba3e27fa24b0e",
         "references/connect-amazon-lambda-fake.md": "sha256:209cc48e6294277dc7c1393c7104ee7123cfb4dccd34bfd4b3a81febb20cbd63",
         "references/connect-amazon-lambda.md": "sha256:49af1ded4f924cd3d8b0215dec31b7bdaf36c22b6aeb846ce89cb1c3dee840df",
         "references/connect-amazon-route53-fake.md": "sha256:fa9930678d452b5c124dcf3a10c2f6c82d723b332cd10c7d89ba6e0dbf703ee9",
@@ -185,6 +185,8 @@
         "references/connect-mpp.md": "sha256:72b688b3caa3e773862a1f41859528056effad9fc0439154a3889cf1aeb05674",
         "references/connect-openfeature-fake.md": "sha256:068079e391b1e868fe6b2dd12598352c89a1a75efae63c9e193855c15a50e5bd",
         "references/connect-openfeature.md": "sha256:d1f995cc907df6183c3a6c5a65e96e07402abc50a8bb329d2f1a1014d711d129",
+        "references/connect-openfga-fake.md": "sha256:522f02f3ff0fb41b13872bf94f0a20f544404cba1e844e42183e5261b9b241d1",
+        "references/connect-openfga.md": "sha256:cf6830d08b58857172383f7ecfdbd6abf0167c222b0c3ed597f299471686d896",
         "references/connect-slack.md": "sha256:ce7470bab92dc7725ea75fdff55902f41b3d8d8b127393e844e4d2442ab786f0",
         "references/connect-storage-core.md": "sha256:8fe715a3cd37b3ed3bbc1436225631f069984b4896e8d80c990cf5d71fe2590a",
         "references/connect-storage-http.md": "sha256:aecda19199afa6090a31b0df7f0248ba856205f138991997006da3cbb32974f4",
@@ -193,11 +195,18 @@
         "references/connect-storage-s3.md": "sha256:4f348ba01be249e55b4a228be503f335db6cbba7efc5552130bc189765a6ea5d",
         "references/connect-x402-fake.md": "sha256:ee299f5986c5b4753b6adf7337419644f99f536d6cbdd83329a93f6e30e67cdb",
         "references/connect-x402.md": "sha256:d9ed5f49396687a5f3fc8e2cc1d5011e30334eebf272d9b5cb643b5c7166452a",
-        "references/core.md": "sha256:5454fcfc8664102b141d939114e39f525c69d3f1e5476bb1a50ff1db71ce120c",
+        "references/core.md": "sha256:d55aebe57e33318ba53fd9626a9219fc66809d487b6551ba954c728665f9acd6",
+        "references/fanbelt-exposed.md": "sha256:f82436edc6c64d107263b3cd7404a625c9683dac553ae404db9e53f543073a24",
+        "references/fanbelt-jooq.md": "sha256:bd8db3de93a6db2c1d5a777317f79f9309094fa8d25319c63899a7487003e608",
+        "references/fanbelt-mysql.md": "sha256:4df5f15ecaba526cb8430846fcd71e20a87d7c570573c600571caf7199ebf7d1",
+        "references/fanbelt-postgres.md": "sha256:330a80b12905c4ceb12f29988bedf4eee53d560ee55f154429ebae2976e04f8c",
+        "references/fanbelt-redis.md": "sha256:113c4c535b66637c3b7dd4f6d6c88030773ee6c1abbaefd8f3461c20c61922a3",
+        "references/fanbelt-testing.md": "sha256:766f43431195b8f72b5f91cbb828fa7eb2a5bcac03e0d7f54c9a36e4311f6461",
+        "references/fanbelt.md": "sha256:0805a0e7915e7d07528c87f4aafb029f0c407d1a9e0a0aaac21e53d442acd5df",
         "references/format-argo.md": "sha256:d07b2d00e22c28b74c5206522f74a429df4bda95232a36869c72efe9ab68ea29",
         "references/format-core.md": "sha256:16b68a109303e2b0dfa3f5317145a7a75fae49c867402eff1ee2eb4618f476ea",
         "references/format-dataframe.md": "sha256:e7500381281156efa1433b23debb70dbf70a5cfb501102a8cb7f7cf8dac5938f",
-        "references/format-fory.md": "sha256:ac6baa84daca04295721f165ff4b82e4c030ffeebd0ae020bc540e2185f5a5e8",
+        "references/format-fory.md": "sha256:e4f4b940446ba4dc0e77c2d3d580305b3fa2aaa7978058d4c2df3f3c2e9eb208",
         "references/format-gson.md": "sha256:04a18c8b86fa082dec7691ccad7cbecc9443c95d74a99606f4b5419ddbfda385",
         "references/format-jackson-csv.md": "sha256:eef7f470ecd28e785bccf0c5feead61d17b864ce6a6492fbd2d42259a0f1c510",
         "references/format-jackson-xml.md": "sha256:9ccbd83f4225d52a53f19ddfca9d18f356587aebce5886e49d4572a2008f12ab",
@@ -207,7 +216,7 @@
         "references/format-kondor-json.md": "sha256:0824c3820654a807f454042c58f2e807154e65d460c782ecfec0511951571bc1",
         "references/format-kotlinx-serialization.md": "sha256:9b447a07caa75cd420e3d4f05490b94027d25a7462c8497d41c6c4997fa74d31",
         "references/format-moshi-yaml.md": "sha256:b2e009a1f08563bbabfe5c091809931e1d5fc669b13de5f882ebd1c58ba1802b",
-        "references/format-moshi.md": "sha256:9375cceae5c173b3a425ae59f2e1da7087f5e3068c2de19745ec1e04cd4cfd77",
+        "references/format-moshi.md": "sha256:ba31e185e3bc0cdab4d78fef7499de13cd4cc465af3d9f90d49e4a9af344064b",
         "references/format-toon.md": "sha256:bcc520effecce2cf6f91bf520ab2f35b3eba9268870b8109259c1faf165954dc",
         "references/format-xml.md": "sha256:cf319bb9ff36bf215e313921d6b999e5dc270845e0ba240f5618d635607920d8",
         "references/incubator-storyboard.md": "sha256:9dcba758c70456e82d6af7d03b9e0ea8593887ae4bb7f820f7a5c4deb1d7c602",
@@ -217,7 +226,7 @@
         "references/ops-failsafe.md": "sha256:73fe5845ac4c0d0c6e906e57abad86ebf68c9c4ae11a06663d5d85625fbca263",
         "references/ops-micrometer.md": "sha256:abb6f496c3dfd34762d1982afb3bcf9b8f14f783c42cdb3f548da84bc314b4c1",
         "references/ops-openfeature.md": "sha256:56b44e8eb987f0c8621573dffee6262aae8cede1555ace9b76230345d16fb50a",
-        "references/ops-opentelemetry.md": "sha256:7b482add815e9d514be950bdf0991bdc8e3f0623a3fd867f4b5e04ad7b448d45",
+        "references/ops-opentelemetry.md": "sha256:6fcd1136b56968d565ad2f225d93eac383e0ea4807236d175d2f646506cde8ef",
         "references/ops-resilience4j.md": "sha256:916c0650c7a8e2b073b175712ceb2e9ab1ccb7376275380f5844dfdab4561ce6",
         "references/platform-aws.md": "sha256:dc205e0ef223657d2a42394016cc7b8c771cab9c897f91b0b2f8c2dff094b9bf",
         "references/platform-azure.md": "sha256:2e67c3ed0573fde8e1e58367013a68bdadba6aac86a41cf1d6b38da9bfab4e59",
@@ -226,8 +235,8 @@
         "references/platform-gcp.md": "sha256:50f831ecb010c4708f35f0d6589d7bb02a594d87932bf8c300ca546b38c84c8c",
         "references/platform-k8s.md": "sha256:300e4fb8967ef9fb8abf5a5163c17269797928615ace0c3c3241b4a93d0239b0",
         "references/postbox.md": "sha256:1ef48d1af21f49e5f9e0d88002a8ea941bb7e16450d288ce5df0fb520c55d896",
-        "references/realtime-core.md": "sha256:927842dcdb2bab79a3b6991940ee0ab98404893ebee8622d410871a60da558e7",
-        "references/security-core.md": "sha256:fe67261b92e80968fe95e896828ab495d27167904232295607e13fdb243fbee2",
+        "references/realtime-core.md": "sha256:5d1e54f8ca1e10be99aa08c1db63e931eaf27b3fa0ef44ab054ce387f1c015b7",
+        "references/security-core.md": "sha256:67b0f65718f8684e94d026ac0406404a59034d2fb27b4909a6d241b5e6543c04",
         "references/security-digest.md": "sha256:d0e49da36adf98af533d48abc5687e0a8f0b6b98860248253e3a164ef02ad570",
         "references/security-oauth.md": "sha256:66ad36afa70f20e4a7c79ad431bee90ae613f363d91e87bc505ebb90232655dc",
         "references/server-apache.md": "sha256:0666bf2941a4203919aff9e960067d589638d45799fe9b5469f35201dc1ffe3f",
@@ -255,7 +264,7 @@
         "references/template-htmlflow.md": "sha256:6fc39560a49342e76beb697742f0f9c87ea44d20fd0c5bc408e004111a982d3e",
         "references/template-jte.md": "sha256:3aa7fda458570ee0fbaeb7d5a1b11fc3a17e8e93a6ed2a27d4ea7c52023d4639",
         "references/template-kotlinx-html.md": "sha256:dd8738584bc71e5fd5d79d73eeb209d84a141cc0da55c7ded8ac69677f5afe7f",
-        "references/template-pebble.md": "sha256:a4e05099fd2ef17a2c0418822bb2e315bf74a34bd36134e3875389268e95bb73",
+        "references/template-pebble.md": "sha256:871df70d52f3469a3fb5af2d463991b95fbc36c40bb6fec4b18d608dd889dfb5",
         "references/template-pug4j.md": "sha256:50fab745a6b9a687c2ca27e4d584c620fc02c38e4167d2b67094a370fb5bc769",
         "references/template-rocker.md": "sha256:7acc70857e88fd1545f624fb40b3aaa8029510a27399f751ef3205807adf867c",
         "references/template-thymeleaf.md": "sha256:14262dd8cf4b15d838c4669f6b5a6dfac0c6fc2945f3dd961cbcdeb2afa7ab8b",
@@ -269,27 +278,15 @@
         "references/testing-strikt.md": "sha256:5522f40e39af730247bf8b98d4efd3f229c6529b7eada4453108705e56caca03",
         "references/testing-tracerbullet.md": "sha256:da3e28f3cbc6c50422bf19fa69ffdf931530cb6f00e3aea7d7effae939a7b79d",
         "references/testing-webdriver-datastar.md": "sha256:5e214c106fc9abfe6b7d1150bfcd7b07a38ade80f4d73175dd9c5500ce3a7975",
-        "references/testing-webdriver.md": "sha256:a8af846e78a5178d7e591f9ef6ae2158fbd838eb9aea5d42063b8b36924b445f",
+        "references/testing-webdriver.md": "sha256:d7a72e548962e0475a4b9a26c173ec13f0d175a20392389d4fdb55f1b3a741d3",
         "references/tools-hotreload.md": "sha256:4834d55613cfab96b7371deebaa3520cf824f1ada80fd26e520f44332bb13664",
         "references/tools-traffic-capture.md": "sha256:4c39bf35f837d6badd0740151a939a5e309f14825a0a8dec1242b42f2af3b1c1",
         "references/tools-verify.md": "sha256:a8af55989059f0095c9d97c08686527919e1dc54b6aebd40b688877eea1d2625",
-        "references/web-datastar.md": "sha256:c3d6f868d9b3535cd702daeecb723a7532b99c19c32ff01198eeae5fe68e10ff",
+        "references/validation.md": "sha256:0d6b8d415dabb4a203c68d0a0cb8202b59ace5891988bcf0add2a10f3abd2811",
+        "references/web-datastar.md": "sha256:27ebc7a578171f51b5ebe1f8780ff3edaec483f51fa87fb46fe4f2068ec9b647",
         "references/web-htmx.md": "sha256:ffeb3a4bdf7e1490ae3d80ff13db29d2306f2c73c5b4333064babdd1bd27af1e",
         "references/webhook.md": "sha256:eecfac65c2367f73fdd48afc59fd1ba77a8a744d7c5c304d19b4d5bca8a8b7d2",
         "references/wiretap.md": "sha256:f765ec74832f0efb31cffa06ddfe11f02eb688b7a2382b493b8a8fb5e7ad8200"
-      }
-    },
-    "karpathy-guidelines": {
-      "source": "https://github.com/forrestchang/andrej-karpathy-skills.git/skills/karpathy-guidelines",
-      "type": "github-subdir",
-      "installed_at": "2026-11-14T16:04:50.193045388-05:00",
-      "repo_url": "https://github.com/forrestchang/andrej-karpathy-skills.git",
-      "subdir": "skills/karpathy-guidelines",
-      "version": "2c60614",
-      "tree_hash": "e119339197d600aa39a24fd7a95c946800c9c949",
-      "commit": "2c606141936f1eeef17fa3043a72095b4765b9c2",
-      "file_hashes": {
-        "SKILL.md": "sha256:6e22cc54cb02a5e98ae42d06d9d7292db0c1b43894831b32879beb0166b2aea7"
       }
     },
     "kobweb-ui": {
@@ -303,36 +300,6 @@
       "commit": "ec157dcb0105e3423ee63c264d406a0a8ede8f59",
       "file_hashes": {
         "SKILL.md": "sha256:700d177c7e6f00ddc1a26e528794f066d860b02a1edea4a7c61d613fdfa42df1"
-      }
-    },
-    "skill-creator": {
-      "source": "https://github.com/anthropics/skills.git/skills/skill-creator",
-      "type": "github-subdir",
-      "installed_at": "2026-11-14T16:04:51.57927806-05:00",
-      "repo_url": "https://github.com/anthropics/skills.git",
-      "subdir": "skills/skill-creator",
-      "version": "1780c5e",
-      "tree_hash": "3cf9a8db32597ba3e24b584a3d696f4e11c7d7b6",
-      "commit": "1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064",
-      "file_hashes": {
-        "LICENSE.txt": "sha256:bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
-        "SKILL.md": "sha256:dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf",
-        "agents/analyzer.md": "sha256:bf68f4cac5a56c673a928c2e6d619586c5b93ea364026ab37547772cb45a663a",
-        "agents/comparator.md": "sha256:fe1fc9787c495d864c5d6eada47396478572325fde1b33a96d78bf4b849b7a3e",
-        "agents/grader.md": "sha256:57134da0c1a4eea33fbd74a1c9c44aa814f07d6bc64de303edb586f941e5d21a",
-        "assets/eval_review.html": "sha256:ce477dcc74dc1c0d1d3352646a79167b5a63634e936b1019160025065974e452",
-        "eval-viewer/generate_review.py": "sha256:fc9d1b9243fe5ab6012ebd579bd76d0035de1b79fd3b969de114defab26478fb",
-        "eval-viewer/viewer.html": "sha256:a53213426ee1100441d701a3a0d49cda7a842f992d2c36463f4d3cc0258575fa",
-        "references/schemas.md": "sha256:8e8876180a8989b406a4d3edddf875b04cdfd5805cc8616686d552b11ce4455f",
-        "scripts/__init__.py": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "scripts/aggregate_benchmark.py": "sha256:123ef128ea5ccc01a4b1ac212ef5567f21e9c13d3d240609780beeb3200c49aa",
-        "scripts/generate_report.py": "sha256:13df7118a3c50c83c4c3250a606d5f2b20b25a3d44cbc392b3d669ec75281453",
-        "scripts/improve_description.py": "sha256:87d864570220b699fac52da309d2d6efdb060647bfebc74f768128e646accf80",
-        "scripts/package_skill.py": "sha256:1a33059b0db1ef73375d46d513e5ea81369d2e8838c970597b0d52ddef8d1c0f",
-        "scripts/quick_validate.py": "sha256:67cf5703402013936c8fb75ad6a1afecd8841d45cc5e606b634eb05825fde365",
-        "scripts/run_eval.py": "sha256:43e3b8f80dbf69c343967ba77e268fae991d9fa3ed68b32a0ff02532cd48657f",
-        "scripts/run_loop.py": "sha256:7bd6f674203168520517eec94c55f493c0d154339b061b4d7c0f0dad187d0f21",
-        "scripts/utils.py": "sha256:3af8ae62c40c73ab712207436a0d9a981e845f25c5a7040229eb189cc8e45bb1"
       }
     },
     "skillshare": {
@@ -413,6 +380,7 @@
   "audit_accepted": {
     "_emilkowalski-skills": [
       "22557f95bddaac768ea8cac8da4249dcdf951ad52b5e0f3158523fadaec0721b",
+      "29daf644fb72337619e320b761bc06433aec80123e48630dd131d2f73c869bab",
       "4d4fa6960e238bb3e08f447b375f50d378c4085b7fc05af14e6044c9ebcb9189",
       "6ce70706606736bd66ca28fc3dadabc453ceb8c74b1d01c8492799768505c592",
       "bf7f95af731d07ddaa92647e3981a8abfcb36d66bbce27cac9f8125e5e5d0e68",
@@ -424,6 +392,12 @@
       "repo_url": "https://github.com/runkids/skillshare.git",
       "skills": [
         "skills/skillshare"
+      ]
+    },
+    {
+      "repo_url": "https://github.com/http4k/agent-skills.git",
+      "skills": [
+        "plugins/http4k/skills/http4k-development"
       ]
     }
   ]
